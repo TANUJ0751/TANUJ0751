@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Tanuj Jain</title>
+<desc id="desc">AI/ML and backend engineer based in Gwalior, India. Five paths meet at the TJ monogram.</desc>
+<rect width="960" height="260" rx="19" fill="#0D1630"/>
+<circle cx="44" cy="50" r="5" fill="#FFB547"/>
+<text x="61" y="57" font-size="18" fill="#B6D4FF" text-anchor="start" font-weight="500">GWALIOR   /   INDIA</text>
+<text x="37" y="145" font-size="79" fill="#F8FAFF" text-anchor="start" font-weight="700">Tanuj Jain</text>
+<text x="42" y="206" font-size="34" fill="#FFB547" text-anchor="start" font-weight="500">AI/ML &amp; backend engineer</text>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.25" fill="#374561"/></pattern></defs><rect x="540" y="10" width="408" height="240" fill="url(#dots)"/>
+<path d="M568 42H625L677 94H800L852 42H914" fill="none" stroke="#FFB547" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="42" r="5" fill="#B6D4FF"/>
+<circle cx="914" cy="42" r="5" fill="#FFB547"/>
+<circle r="5" fill="white" opacity="0"><animateMotion path="M568 42H625L677 94H800L852 42H914" begin="0.0s" dur="3s"/><animate attributeName="opacity" values="0;1;1;0" begin="0.0s" dur="3s"/></circle>
+<path d="M568 86H625L651 112H826L852 86H914" fill="none" stroke="#B6D4FF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="86" r="5" fill="#B6D4FF"/>
+<circle cx="914" cy="86" r="5" fill="#FFB547"/>
+<circle r="5" fill="white" opacity="0"><animateMotion path="M568 86H625L651 112H826L852 86H914" begin="0.32s" dur="3s"/><animate attributeName="opacity" values="0;1;1;0" begin="0.32s" dur="3s"/></circle>
+<path d="M568 130H625L625 130H852L852 130H914" fill="none" stroke="#FFB547" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="130" r="5" fill="#B6D4FF"/>
+<circle cx="914" cy="130" r="5" fill="#FFB547"/>
+<circle r="5" fill="white" opacity="0"><animateMotion path="M568 130H625L625 130H852L852 130H914" begin="0.64s" dur="3s"/><animate attributeName="opacity" values="0;1;1;0" begin="0.64s" dur="3s"/></circle>
+<path d="M568 174H625L651 148H826L852 174H914" fill="none" stroke="#B6D4FF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="174" r="5" fill="#B6D4FF"/>
+<circle cx="914" cy="174" r="5" fill="#FFB547"/>
+<circle r="5" fill="white" opacity="0"><animateMotion path="M568 174H625L651 148H826L852 174H914" begin="0.96s" dur="3s"/><animate attributeName="opacity" values="0;1;1;0" begin="0.96s" dur="3s"/></circle>
+<path d="M568 218H625L677 166H800L852 218H914" fill="none" stroke="#FFB547" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="218" r="5" fill="#B6D4FF"/>
+<circle cx="914" cy="218" r="5" fill="#FFB547"/>
+<circle r="5" fill="white" opacity="0"><animateMotion path="M568 218H625L677 166H800L852 218H914" begin="1.28s" dur="3s"/><animate attributeName="opacity" values="0;1;1;0" begin="1.28s" dur="3s"/></circle>
+<g transform="translate(690 80) scale(1.25)"><rect width="80" height="80" rx="18" fill="#FFB547"/><path d="M14 22H44M29 22V57M61 22V47Q61 64 44 57" fill="none" stroke="#0D1630" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

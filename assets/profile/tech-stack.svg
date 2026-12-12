@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 120" width="960" height="120" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">From models to interfaces</title>
+<desc id="desc">Python and TensorFlow, FastAPI and WebSockets, React and Flutter.</desc>
+<rect width="960" height="120" rx="19" fill="#0D1630"/>
+<text x="160" y="50" font-size="29" fill="#FFB547" text-anchor="middle" font-weight="700">Models</text>
+<text x="160" y="89" font-size="23" fill="#F8FAFF" text-anchor="middle" font-weight="500">Python · TensorFlow</text>
+<text x="480" y="50" font-size="29" fill="#FFB547" text-anchor="middle" font-weight="700">Services</text>
+<text x="480" y="89" font-size="23" fill="#F8FAFF" text-anchor="middle" font-weight="500">FastAPI · WebSockets</text>
+<text x="320" y="65" font-size="31" fill="#B6D4FF" text-anchor="middle" font-weight="500">→</text>
+<text x="800" y="50" font-size="29" fill="#FFB547" text-anchor="middle" font-weight="700">Interfaces</text>
+<text x="800" y="89" font-size="23" fill="#F8FAFF" text-anchor="middle" font-weight="500">React · Flutter</text>
+<text x="640" y="65" font-size="31" fill="#B6D4FF" text-anchor="middle" font-weight="500">→</text>
+</svg>

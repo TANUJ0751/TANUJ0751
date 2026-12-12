@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 174" width="960" height="174" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Four projects</title>
+<desc id="desc">Retail, market data, document retrieval and incident analysis.</desc>
+<rect width="960" height="174" rx="19" fill="#0D1630"/>
+<g transform="translate(97 25)"><path d="M0 0H46L40 15H6ZM6 22V46H40V22M20 46V29H29V46" fill="none" stroke="#FFB547" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g><text x="120" y="112" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">Avalio</text>
+<text x="120" y="145" font-size="21" fill="#B6D4FF" text-anchor="middle" font-weight="500">Offline billing</text>
+<g transform="translate(337 25)"><path d="M0 25H10L17 4L27 42L34 20H46" fill="none" stroke="#FFB547" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g><text x="360" y="112" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">DreamLand</text>
+<text x="360" y="145" font-size="21" fill="#B6D4FF" text-anchor="middle" font-weight="500">Market streams</text>
+<path d="M240 30v112" fill="none" stroke="#394761" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(577 25)"><path d="M4 1H33V16M4 1V44H21M12 11H24M12 20H20M38 37L47 46M40 30A10 10 0 1 1 20 30A10 10 0 1 1 40 30" fill="none" stroke="#FFB547" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g><text x="600" y="112" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">FinSight AI</text>
+<text x="600" y="145" font-size="21" fill="#B6D4FF" text-anchor="middle" font-weight="500">Cited answers</text>
+<path d="M480 30v112" fill="none" stroke="#394761" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(817 25)"><path d="M23 2L2 43H44ZM23 16V26M23 34V35" fill="none" stroke="#FFB547" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g><text x="840" y="112" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">OpsPilot AI</text>
+<text x="840" y="145" font-size="21" fill="#B6D4FF" text-anchor="middle" font-weight="500">Incident analysis</text>
+<path d="M720 30v112" fill="none" stroke="#394761" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

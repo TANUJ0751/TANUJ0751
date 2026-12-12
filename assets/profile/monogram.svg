@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">TJ</title>
+<desc id="desc">Tanuj Jain</desc>
+<rect width="36" height="36" rx="9" fill="#0D1630"/>
+<g transform="translate(0 0) scale(0.45)"><rect width="80" height="80" rx="18" fill="#FFB547"/><path d="M14 22H44M29 22V57M61 22V47Q61 64 44 57" fill="none" stroke="#0D1630" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

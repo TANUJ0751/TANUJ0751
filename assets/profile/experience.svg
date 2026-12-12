@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 140" width="960" height="140" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Internship start dates</title>
+<desc id="desc">Rinex AI in July 2024, Labmentix in June 2025 and Synlane TechCore in December 2025.</desc>
+<rect width="960" height="140" rx="19" fill="#0D1630"/>
+<path d="M160 63H800" fill="none" stroke="#B6D4FF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="160" cy="63" r="9" fill="#FFB547"/>
+<text x="160" y="38" font-size="23" fill="#B6D4FF" text-anchor="middle" font-weight="500">Jul 2024</text>
+<text x="160" y="109" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">Rinex AI</text>
+<circle cx="480" cy="63" r="9" fill="#FFB547"/>
+<text x="480" y="38" font-size="23" fill="#B6D4FF" text-anchor="middle" font-weight="500">Jun 2025</text>
+<text x="480" y="109" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">Labmentix</text>
+<circle cx="800" cy="63" r="9" fill="#FFB547"/>
+<text x="800" y="38" font-size="23" fill="#B6D4FF" text-anchor="middle" font-weight="500">Dec 2025</text>
+<text x="800" y="109" font-size="28" fill="#F8FAFF" text-anchor="middle" font-weight="700">Synlane TechCore</text>
+</svg>

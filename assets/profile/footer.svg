@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 76" width="960" height="76" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Tanuj Jain</title>
+<desc id="desc">Gwalior, India</desc>
+<rect width="960" height="76" rx="19" fill="#0D1630"/>
+<text x="31" y="48" font-size="27" fill="#F8FAFF" text-anchor="start" font-weight="700">Tanuj Jain</text>
+<path d="M205 39H410L429 20H520L558 56H632L649 39H717" fill="none" stroke="#FFB547" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="205" cy="39" r="5" fill="#FFB547"/>
+<circle cx="717" cy="39" r="5" fill="#FFB547"/>
+<text x="926" y="47" font-size="24" fill="#B6D4FF" text-anchor="end" font-weight="500">Gwalior, India</text>
+</svg>
